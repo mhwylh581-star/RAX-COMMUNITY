@@ -1,0 +1,13 @@
+
+{
+  "name": "rax-community",
+  "version": "1.0.0",
+  "description": "RAX Community Bank, Games and Stock Market",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
